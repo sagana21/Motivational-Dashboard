@@ -1,0 +1,107 @@
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page Background */
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #ff6ec4, #ff9a9e, #fad0c4);
+}
+
+/* Remove Vite side spacing */
+
+#root {
+  width: 100%;
+}
+
+/* Main container */
+
+.app {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Title */
+
+.title {
+  font-size: 42px;
+  color: white;
+  margin-bottom: 30px;
+}
+
+/* Quote Card */
+
+.quote-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 60%;
+  margin: auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Quote text */
+
+.quote-text {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* Author */
+
+.author-text {
+  font-size: 18px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+
+button {
+  padding: 10px 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #ff4da6;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff2e95;
+}
+
+button:disabled {
+  background: gray;
+}
+
+/* Liked Quotes Section */
+
+.liked-section {
+  background: white;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 12px;
+  width: 60%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* List */
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 8px 0;
+}
